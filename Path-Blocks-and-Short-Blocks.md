@@ -7,4 +7,4 @@ There are Stair versions of the Short Stone Block.
 
 ![2024-07-23_20 18 36](https://github.com/user-attachments/assets/b81bfc83-bb6e-4b5f-8338-2ed86023bd0a)
 
-Note: You can't grow stuff on the Short Grass Block because it's not a full block.
+Note: You can't grow stuff on the Short Grass Block or Short Dirt Block because they're not full blocks.
