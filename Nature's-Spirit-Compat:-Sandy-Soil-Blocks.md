@@ -3,4 +3,4 @@
 Pure Sandy Soil only has the non-rocky texture.
 Rocky sandy Soil only has the rocky texture.
 
-Grassy sandy soil for livening up your desert! (Suggested By Eko/Jununo)
+Grassy sandy soil for livening up your desert! (Requested By Eko/Jununo)
