@@ -13,4 +13,8 @@ The reason I made this mod.
 
 ![2024-07-23_21 10 31](https://github.com/user-attachments/assets/8ce4682a-84af-4bb1-a9f3-a5070a3bf11d)
 
+Also comes in Red and Pink (Nature's spirit compat)
+![2024-08-08_21 07 41](https://github.com/user-attachments/assets/f0de7f38-6d5b-42e2-94a1-99e60cbc1b79)
+
+
 Need I say more?
