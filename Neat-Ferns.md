@@ -11,3 +11,5 @@ Support for Nature's Spirit Ferns too!
 **All "Neat" Ferns:**
 
 ![2024-08-08_21 40 07](https://github.com/user-attachments/assets/2cb57e89-aa4c-40b6-a446-85955e679e8c)
+
+Lush and Flaxen Ferns are from Nature's Spirit.
