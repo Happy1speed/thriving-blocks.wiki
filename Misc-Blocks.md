@@ -1,4 +1,4 @@
-![2024-07-23_20 59 35](https://github.com/user-attachments/assets/48ff7126-c684-437a-bf35-a62fa3c4ac0f)
+![2024-08-08_21 47 04](https://github.com/user-attachments/assets/b45c55ef-e544-448c-8ef2-b11f4b83e2cc)
 
 Golden Buttons are only held down for 2 ticks.
 
@@ -7,4 +7,6 @@ These do not generate bubble columns but will hurt if you step on them.
 
 Moss Grass Blocks (not to be confused with mossy grass blocks) are like grass blocks but instead of grass, its moss!
 
-Flowering Jungle Leaves' texture is subject to change.
+Flowering Jungle Leaves drop cherry blossom particles. 
+
+Unfortunately, they have a render error when leaves are set to fast in the graphics settings. I'll look into this later.
