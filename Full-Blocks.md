@@ -18,3 +18,7 @@ Also comes in Red and Pink (Nature's spirit compat)
 
 
 Need I say more?
+
+Purpur Joints use the end texture of the purpur pillar:
+![2024-09-09_18 54 44](https://github.com/user-attachments/assets/d2d9aeb5-4f8f-497d-ada6-5b386cb27c6b)
+
